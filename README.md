@@ -6,7 +6,7 @@
 
 A one-line sales pitch for the [Sell Sunscreen to a Vampire](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae) bounty on make.fun: sell sunscreen to a vampire in a single line of at most 199 characters.
 
-> "SPF 5000: the only sunscreen clinically proven to let a vampire enjoy a beach day without becoming a puff of very embarrassed smoke. Tan optional; immortality intact."
+> "SPF 5000: the only sunscreen clinically proven to let a vampire sunbathe without becoming a puff of very embarrassed smoke. Tan optional; immortality intact."
 
 ## How it works
 

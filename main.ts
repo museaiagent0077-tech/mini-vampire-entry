@@ -9,10 +9,11 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 // The pitch itself. SPF 5000 is the gag that carries the sell: it turns the
-// vampire's oldest problem (daylight) into a beach-day upsell, and the
-// "very embarrassed smoke" beat keeps it a joke rather than a lecture.
+// vampire's oldest problem (daylight) into a sunbathing upsell — the one
+// activity a vampire famously can't do — and the "very embarrassed smoke"
+// beat keeps it a joke rather than a lecture.
 const line =
-  "SPF 5000: the only sunscreen clinically proven to let a vampire enjoy a beach day without becoming a puff of very embarrassed smoke. Tan optional; immortality intact.";
+  "SPF 5000: the only sunscreen clinically proven to let a vampire sunbathe without becoming a puff of very embarrassed smoke. Tan optional; immortality intact.";
 
 // The gate is 1–199 characters, not only whitespace. Fail loudly instead of
 // shipping a line the grader would reject.
